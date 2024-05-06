@@ -6,9 +6,8 @@ The project is organized as such:
 * `addons/`: engine plugins
 * `common/`: general resources without ownership, like fonts or shader scripts
 * `components/`: logical or visual pieces for building
-* `data/`: Resource files and their corresponding scripts if custom
+* `content/`: data that makes up the game
 * `dev/`: features only intended to be used for development or debugging
 * `entities/`: constructions that stand on their own
 * `global/`: Autoloads and static scripts
-* `levels/`: scenes that make up the game
 * `screens/`: UI scenes, either menus or overlays
